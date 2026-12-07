@@ -29,8 +29,12 @@ Download the Android app: **NyayaMitra-v1.0.0.apk**
 
 **Version:** 1.0.1 
 **Platform:** Android (API 24+)  
-**Size:** ~220 MB  
+**Size:** ~49 MB  
 **Package:** `in.nyayamitrawb`
+
+** Pre-Requisites: **
+Android 8.0+ (tested on Android 15 / Nothing OS 3.2 and Android 16 emulator)
+~79 MB storage
 
 ### Installation
 1. Download the APK file
@@ -75,9 +79,6 @@ This project is MIT licensed under the terms in [LICENSE](LICENSE).
 
 - **Website:** https://nyayamitrawb.in
 - **Email:** namaste@nyayamitrawb.in
-- **Advocate:** Bar Council of India enrolled
-- **Support Hours:** Mon–Fri, 10 AM – 6 PM IST
-
 ---
 
 ## 🏷️ Compliance & Credits
