@@ -25,7 +25,7 @@
 
 ## 📱 Mobile Application
 
-Download the Android app: **NyayaMitra-v1.0.0.apk**
+Download the Android app: **NyayaMitra-v1.0.1.apk**
 
 **Version:** 1.0.1 
 **Platform:** Android (API 24+)  
