@@ -27,7 +27,7 @@
 
 Download the Android app: **NyayaMitra-v1.0.0.apk**
 
-**Version:** 1.0.0  
+**Version:** 1.0.1 
 **Platform:** Android (API 24+)  
 **Size:** ~220 MB  
 **Package:** `in.nyayamitrawb`
